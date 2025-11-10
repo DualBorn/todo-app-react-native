@@ -251,7 +251,6 @@ const HeaderTitle = styled.Text<{ color: string }>`
   font-weight: ${(props) => props.theme.typography.fontWeight.bold};
   color: ${(props) => props.color};
   letter-spacing: 12px;
-  text-transform: uppercase;
 `;
 
 const ThemeToggleButton = styled.TouchableOpacity`
@@ -362,10 +361,7 @@ const ClearButtonText = styled.Text<{ color: string }>`
 
 const FilterCard = styled.View<{ backgroundColor: string; shadowColor: string }>`
   background-color: ${(props) => props.backgroundColor};
-  border-top-left-radius: ${(props) => props.theme.borderRadius.md}px;
-  border-top-right-radius: ${(props) => props.theme.borderRadius.md}px;
-  border-bottom-left-radius: ${(props) => props.theme.borderRadius.md}px;
-  border-bottom-right-radius: ${(props) => props.theme.borderRadius.md}px;
+  border-radius: ${(props) => props.theme.borderRadius.md}px;
   padding: ${(props) => props.theme.spacing.md}px;
   margin-bottom: ${(props) => props.theme.spacing.md}px;
   shadow-color: ${(props) => props.shadowColor};

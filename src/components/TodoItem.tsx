@@ -152,7 +152,6 @@ const Checkmark = styled.Text`
   font-size: 14px;
   font-weight: bold;
   line-height: 18px;
-  text-shadow: 0 0 4px rgba(255, 255, 255, 0.5); // Subtle glow
 `;
 
 const TextContainer = styled.View`
